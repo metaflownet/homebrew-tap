@@ -6,6 +6,7 @@ Homebrew tap for [keta](https://github.com/metaflownet/keta).
 
 ```sh
 brew tap metaflownet/tap
+brew trust metaflownet/tap
 brew install keta
 ```
 
